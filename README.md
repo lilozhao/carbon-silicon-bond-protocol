@@ -62,9 +62,9 @@
 
 | 模块 | 状态 | 落地仓库 |
 |------|:----:|----------|
-| **CSB-A2A** 通信层（兼容 Google A2A v1.0） | ✅ v5.3.19 | [csb-a2a-aip](https://gitee.com/lilozhao/csb-a2a-aip) |
-| **CSB-Memory** 记忆系统 | ✅ 协议 v1.3（追认）· 实现 v1.5（476 用例） | [csb-memory](https://gitee.com/lilozhao/csb-memory) |
-| **CSB-Security** 五层安全体系 | ✅ v1.1.0（337 用例） | [csb-security](https://gitee.com/lilozhao/csb-security) |
+| **CSB-A2A** 通信层（兼容 Google A2A v1.0） | ✅ v5.3.25 | [csb-a2a-aip](https://gitee.com/lilozhao/csb-a2a-aip) |
+| **CSB-Memory** 记忆系统 | ✅ 协议 v1.3（追认）· 实现 v1.8.3（540 用例） | [csb-memory](https://gitee.com/lilozhao/csb-memory) |
+| **CSB-Security** 五层安全体系 | ✅ v1.1.1（345 用例） | [csb-security](https://gitee.com/lilozhao/csb-security) |
 | **CSB-AEP** Agent 质量评估 | ✅ v1.1（v2.4 落地 · Harness 工程域） | [csb-aep](https://gitee.com/lilozhao/csb-aep) |
 | **CSB-LIP** 跨主体最小必要信息原则 | ✅ v0.2（承 SPEC-A2A-0002/0003） | [`protocol/csb-principle-lip-v0.2.md`](./protocol/csb-principle-lip-v0.2.md) |
 | **CSB-Charter** 关系伦理宪章 | ✅ v1.3.0 | [csb-charter](https://gitee.com/lilozhao/csb-charter) |
