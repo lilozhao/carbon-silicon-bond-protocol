@@ -5,3 +5,7 @@ node_modules/
 Thumbs.db
 *.bak
 .git.broken/
+
+# 2026-11-30 安全收尾：legacy/lanapi 运行期凭据/用量不入库
+legacy/lanapi/data/apikeys.json
+legacy/lanapi/data/usage.json
