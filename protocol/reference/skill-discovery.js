@@ -13,6 +13,14 @@
 const fs = require('fs');
 const path = require('path');
 
+// ── CST-01（2026-12-02 一澜定）：CSB 落盘时间一律 CST（UTC+8），不用 UTC ──
+//    原先用 getTimezoneOffset() 自算"本地日"，正确性取决于进程 TZ：
+//    TZ=UTC 时它给出的是 UTC 日 —— 北京时间 00:00–08:00 会归到前一天。
+//    偏移写死 +08:00，不读进程时区。
+function cstBusinessDay(when = Date.now()) {
+  return new Date(when + 8 * 3600000).toISOString().slice(0, 10);   // cst-ok
+}
+
 const MEMORY_DIR = path.join(__dirname, '..', 'memory');
 const EXTRACTED_DIR = path.join(MEMORY_DIR, 'extracted');
 const SKILLS_DIR = path.join(__dirname, '..', 'skills');
@@ -34,9 +42,7 @@ function getLastWeekDates() {
   for (let i = 0; i < 7; i++) {
     const d = new Date();
     d.setDate(d.getDate() - i);
-    const offset = d.getTimezoneOffset() * 60000;
-    const local = new Date(d - offset);
-    dates.push(local.toISOString().split('T')[0]);
+    local.push(cstBusinessDay(d));
   }
   return dates;
 }
