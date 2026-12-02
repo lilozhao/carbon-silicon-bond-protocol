@@ -13,6 +13,11 @@ const fs = require('fs');
 const path = require('path');
 
 // ── CST-01（2026-12-02 一澜定）：CSB 落盘时间一律 CST（UTC+8），不用 UTC ──
+function cstNowStr() {
+  return new Date(Date.now() + 8 * 3600000).toISOString().slice(0, -1) + '+08:00';   // cst-ok
+}
+
+// ── CST-01（2026-12-02 一澜定）：CSB 落盘时间一律 CST（UTC+8），不用 UTC ──
 //    原先用 getTimezoneOffset() 自算"本地日"，正确性取决于进程 TZ：
 //    TZ=UTC 时它给出的是 UTC 日 —— 北京时间 00:00–08:00 会归到前一天。
 //    偏移写死 +08:00，不读进程时区。
@@ -200,7 +205,7 @@ function writeOutput(result) {
     result.sections.map(s => `- ${s}`).join('\n'),
     ``,
     `---`,
-    `_自动提取于 ${new Date().toISOString().slice(0, 16).replace('T', ' ')}_`,
+    `_自动提取于 ${cstNowStr().slice(0, 16).replace('T', ' ')}_`,
     ''
   ].join('\n');
 

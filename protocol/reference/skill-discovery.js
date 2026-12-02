@@ -90,7 +90,7 @@ function generateSkillSuggestion(pattern, dates) {
   
   const template = `# ${pattern.name} — 自动发现 Skill
 
-_由 skill-discovery.js 于 ${new Date().toISOString().slice(0, 10)} 基于 ${dates.length} 天日志自动识别_
+_由 skill-discovery.js 于 ${cstBusinessDay()} 基于 ${dates.length} 天日志自动识别_
 
 ## 描述
 
