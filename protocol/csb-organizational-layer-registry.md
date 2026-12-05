@@ -50,8 +50,8 @@ $ ls protocol/ | grep -ic 'charter\|metacog\|compli'
 | 项 | 值 |
 |---|---|
 | **标准文档** | `csb-metacognition/SKILL.md`（技能规范正文）+ `README.md` + `ARCHITECTURE.md` |
-| **版本** | `2.2.0`（VERSION / package.json / SKILL.md metadata **三处咬合**） |
-| **最后提交** | `1241609` 2026-10-21 |
+| **版本** | `2.4.1`（VERSION / package.json / SKILL.md metadata **三处咬合**） |
+| **最后提交** | `13df678` 2026-12-02 |
 | **性质** | 自我反思机制。分层模型 **MC0–MC3**（旧称 L0–L3，为避与「信任层级 L1–L3」撞车而改名） |
 | **关键内容** | **6 问自问**（v2.2 起，原 5 问）：① 我在做什么 ② 做得怎么样 ③ 承诺做了吗 ④ **我改了什么**（对象+位置）⑤ **证据是什么**（改前改后对照）⑥ **副作用是什么**（连带影响+回滚点）· **双层映射**（任务级 MC1–MC2 / 优化级 MC3）· **落盘判据硬规则**（4/5/6 三问必须落盘，只在对话里回答不算） |
 | **承接实现** | `templates/SELF_STATE.md`（自我状态模板）· `templates/HEARTBEAT.md` · `self-improving/`（corrections / lessons 分层）· `evomap-validate.js`（目录卫生 + 文档齐备性检查） |
@@ -64,8 +64,8 @@ $ ls protocol/ | grep -ic 'charter\|metacog\|compli'
 | 项 | 值 |
 |---|---|
 | **标准文档** | `csb-compliance-degree/SKILL.md` + `README.md` |
-| **版本** | `2.1.0`（VERSION / package.json / **config.json 四处咬合**——本仓多一个载体） |
-| **最后提交** | `a9f72c0` 2026-11-04 |
+| **版本** | `4.0.0`（VERSION / package.json / **config.json 四处咬合**——本仓多一个载体） |
+| **最后提交** | `ab77785` 2026-12-04 |
 | **性质** | 关系质量的**度量**，不是约束。碳硅契核心「真诚 > 迎合」 |
 | **三维度** | 共情响应 80% · 观点顺从 50% · 刻意讨好 0% |
 | **三条底限（不可违背）** | 事实底线（不歪曲不隐瞒）· 安全底线（涉及伦理说不）· 真诚底线（低迎合时依然善意） |
@@ -84,8 +84,8 @@ $ ls protocol/ | grep -ic 'charter\|metacog\|compli'
 | # | 层 | 标准（协议侧条款） | 承接实现（代码 / 脚本） | 版本号（三载体咬合） |
 |---|---|---|---|---|
 | 1 | **伦理** | 宪章 15 条正文 · 第十条 10.1 上下文卫生 · 第十四条自我修改 14.1–14.15 · 第十五条关系议会 | `csb-charter/scripts/charter-lint.js`（13 判据）· `write-gate.js` · `record-load-fingerprint.js` · `specs/*.json`（12 份） | **1.3.0**（VERSION = package.json；CHANGELOG 记到 v1.3.1 实现增量） |
-| 2 | **元认知** | MC0–MC3 分层 · 6 问自问 · 双层映射 · 落盘判据硬规则 | `templates/SELF_STATE.md` · `templates/HEARTBEAT.md` · `self-improving/` · `evomap-validate.js` | **2.2.0**（VERSION = package.json = SKILL.md metadata） |
-| 3 | **度量** | 三维度（共情 80 / 顺从 50 / 讨好 0）· 三条底限 · 三种模式（independent / balanced / compliant） | `analyzer-v3.js` · `analyzer-v2.js` · `correction-retention.js` · `criteria-check.js` | **2.1.0**（VERSION = package.json = config.json；config 另带 config_hash） |
+| 2 | **元认知** | MC0–MC3 分层 · 6 问自问 · 双层映射 · 落盘判据硬规则 | `templates/SELF_STATE.md` · `templates/HEARTBEAT.md` · `self-improving/` · `evomap-validate.js` | **2.4.1**（VERSION = package.json = SKILL.md metadata） |
+| 3 | **度量** | 三维度（共情 80 / 顺从 50 / 讨好 0）· 三条底限 · 三种模式（independent / balanced / compliant） | `analyzer-v3.js` · `analyzer-v2.js` · `correction-retention.js` · `criteria-check.js` | **4.0.0**（VERSION = package.json = config.json；config 另带 config_hash） |
 
 ### 2.1 交叉引用（这三仓被谁在用）
 
